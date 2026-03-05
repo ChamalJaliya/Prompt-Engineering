@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Prompt Engineering</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-text">Advanced Prompt Engineering</span>
+            </div>
+            <div class="nav-progress">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Side Navigation Menu -->
+    <div class="side-menu" id="sideMenu">
+        <div class="menu-content">
+            <h3>Contents</h3>
+            <ul id="menuList">
+                <li><a href="#hero" data-section="0">Home</a></li>
+                <li><a href="#introduction" data-section="0.5">What is PE?</a></li>
+                <li><a href="#overview" data-section="1">Course Overview</a></li>
+                <li><a href="#mindset" data-section="2">Mindset</a></li>
+                <li><a href="#protocols" data-section="2">Enterprise Protocols</a></li>
+                <li><a href="#foundation" data-section="3">How AI Works</a></li>
+                <li><a href="#context" data-section="4">The Zero-Context Problem</a></li>
+                <li><a href="#framework" data-section="5">6-Part Framework</a></li>
+                <li><a href="#examples" data-section="6">Prompt Examples</a></li>
+                <li><a href="#iteration" data-section="7">Iteration Loop</a></li>
+                <li><a href="#advanced" data-section="8">Advanced Techniques</a></li>
+                <li><a href="#stack" data-section="13">Prompt Stack</a></li>
+                <li><a href="#templates" data-section="14">Templates</a></li>
+                <li><a href="#antipatterns" data-section="15">Common Mistakes</a></li>
+                <li><a href="#future" data-section="16">Future Trends</a></li>
+                <li><a href="#takeaways" data-section="17">Key Takeaways</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Section 1: Hero -->
+        <section class="section hero-section" id="hero">
+            <div class="particles" id="particles"></div>
+            <div class="hero-content">
+
+                <h1 class="hero-title animate-in">
+                    Advanced Prompt<br>
+                    <span class="gradient-text">Engineering</span>
+                </h1>
+                <p class="hero-subtitle animate-in">Complete Frameworks, Templates & Strategies</p>
+
+                <div class="scroll-indicator">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <span>Scroll to explore</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: What is Prompt Engineering -->
+        <section class="section dark-section" id="introduction">
+            <div class="container">
+                <h2 class="section-title" data-animate>What is <span class="gradient-text">Prompt Engineering?</span>
+                </h2>
+                <p class="section-subtitle" data-animate>The bridge between human intent and machine execution</p>
+                <div class="lessons-grid">
+                    <div class="lesson-card glass" data-animate>
+                        <div class="icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 16v-4" />
+                                <path d="M12 8h.01" />
+                            </svg>
+                        </div>
+                        <h3>The Definition</h3>
+                        <p>The strategic process of refining and optimizing inputs (prompts) to guide Large Language
+                            Models (LLMs) toward accurate, high-quality, and context-aware outputs.</p>
+                    </div>
+                    <div class="lesson-card glass" data-animate>
+                        <div class="icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--violet)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <h3>Why It Matters</h3>
+                        <p>LLMs are "statistically average" by default. Prompt engineering separates common usage from
+                            high-level professional application, extracting the peak performance of model capabilities.
+                        </p>
+                    </div>
+                    <div class="lesson-card glass" data-animate>
+                        <div class="icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m18 16 4-4-4-4" />
+                                <path d="m6 8-4 4 4 4" />
+                                <path d="m14.5 4-5 16" />
+                            </svg>
+                        </div>
+                        <h3>The Core Challenge</h3>
+                        <p>AI lacks intuition. It processes language literally without knowing your personal context,
+                            goals, or silent assumptions. Prompting bridges this communication gap.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Course Overview -->
+        <section class="section" id="overview">
+            <div class="container">
+                <h2 class="section-title" data-animate>Course Overview</h2>
+                <p class="section-subtitle" data-animate>5 Essential Lessons</p>
+                <div class="lessons-grid">
+                    <div class="lesson-card glass" data-animate>
+                        <div class="lesson-number">00</div>
+                        <h3>Mindset</h3>
+                        <p>Building the right mental framework for AI interaction</p>
+                    </div>
+                    <div class="lesson-card glass" data-animate>
+                        <div class="lesson-number">01</div>
+                        <h3>Writing for an Alien</h3>
+                        <p>Understanding AI's perspective and requirements</p>
+                    </div>
+                    <div class="lesson-card glass" data-animate>
+                        <div class="lesson-number">02</div>
+                        <h3>The 6-Part Framework</h3>
+                        <p>Master the complete prompt architecture</p>
+                    </div>
+                    <div class="lesson-card glass" data-animate>
+                        <div class="lesson-number">03</div>
+                        <h3>Iteration Loop</h3>
+                        <p>Refining prompts through systematic improvement</p>
+                    </div>
+                    <div class="lesson-card glass" data-animate>
+                        <div class="lesson-number">04</div>
+                        <h3>Advanced Prompting</h3>
+                        <p>Meta-prompting, chain-prompting, and beyond</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Mindset -->
+        <section class="section dark-section" id="mindset">
+            <div class="container">
+                <h2 class="section-title" data-animate>Lesson 00: <span class="gradient-text">Mindset</span></h2>
+                <div class="mindset-grid">
+                    <div class="mindset-card glass" data-animate>
+                        <div class="icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="6" width="20" height="12" rx="2" />
+                                <path d="M6 12h4" />
+                                <path d="M8 10v4" />
+                                <path d="M15 13h.01" />
+                                <path d="M18 11h.01" />
+                            </svg>
+                        </div>
+                        <h3>Think Like a System</h3>
+                        <p>Overcome obstacles through strategic iteration and logic</p>
+                    </div>
+                    <div class="mindset-card glass" data-animate>
+                        <div class="icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--violet)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m22 2-7 20-4-9-9-4Z" />
+                                <path d="M22 2 11 13" />
+                            </svg>
+                        </div>
+                        <h3>AI as an Amplifier</h3>
+                        <p>Enhance your existing domain expertise, not replace it</p>
+                    </div>
+                    <div class="mindset-card glass" data-animate>
+                        <div class="icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 12h4l3-9 5 18 3-9h5" />
+                            </svg>
+                        </div>
+                        <h3>Objective Analysis</h3>
+                        <p>Maintain critical detachment during the iteration process</p>
+                    </div>
+                    <div class="mindset-card glass" data-animate>
+                        <div class="icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--violet)"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <h3>Momentum > Perfection</h3>
+                        <p>Focus on systematic progress and continuous improvement</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Enterprise Protocols -->
+        <section class="section" id="protocols">
+            <div class="container">
+                <h2 class="section-title" data-animate>Enterprise <span class="gradient-text">Protocols</span></h2>
+                <div class="protocols-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                    <div class="protocol-card glass" data-animate
+                        style="padding: 2rem; border-left: 4px solid var(--electric-blue);">
+                        <div class="protocol-icon" style="margin-bottom: 1rem;"><svg width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg></div>
+                        <h3 style="margin-bottom: 0.5rem;">Data Security & Privacy</h3>
+                        <p style="color: var(--gray-400); font-size: 0.95rem;">Never copy-paste PII, proprietary source
+                            code, or internal financial data into public models without zero-retention agreements. Use
+                            Enterprise versions for dedicated data silos.</p>
+                    </div>
+                    <div class="protocol-card glass" data-animate
+                        style="padding: 2rem; border-left: 4px solid var(--violet);">
+                        <div class="protocol-icon" style="margin-bottom: 1rem;"><svg width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="var(--violet)" stroke-width="2">
+                                <path
+                                    d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                                <line x1="12" y1="9" x2="12" y2="13" />
+                                <line x1="12" y1="17" x2="12.01" y2="17" />
+                            </svg></div>
+                        <h3 style="margin-bottom: 0.5rem;">Zero-Trust Validation</h3>
+                        <p style="color: var(--gray-400); font-size: 0.95rem;">Treat all AI assertions as unverified
+                            drafts. Mandatory human-in-the-loop verification for code, citations, and logic is the only
+                            way to mitigate hallucination risks.</p>
+                    </div>
+                    <div class="protocol-card glass" data-animate
+                        style="padding: 2rem; border-left: 4px solid var(--electric-blue);">
+                        <div class="protocol-icon" style="margin-bottom: 1rem;"><svg width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg></div>
+                        <h3 style="margin-bottom: 0.5rem;">PII Reduction & Masking</h3>
+                        <p style="color: var(--gray-400); font-size: 0.95rem;">Replace sensitive data with generic
+                            tokens like <strong>[USER_A]</strong>. Use synthetic datasets for development to ensure
+                            real-world identifiers never enter the prompt stream.</p>
+                    </div>
+                    <div class="protocol-card glass" data-animate
+                        style="padding: 2rem; border-left: 4px solid var(--violet);">
+                        <div class="protocol-icon" style="margin-bottom: 1rem;"><svg width="32" height="32"
+                                viewBox="0 0 24 24" fill="none" stroke="var(--violet)" stroke-width="2">
+                                <path d="M23 4v6h-6" />
+                                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+                            </svg></div>
+                        <h3 style="margin-bottom: 0.5rem;">Breaking Answer Loops</h3>
+                        <p style="color: var(--gray-400); font-size: 0.95rem;">If AI repeats errors: 1. Clear the thread
+                            context. 2. Force 'Chain of Thought' from first principles. 3. Systematically list precisely
+                            what was incorrect in the previous iteration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Foundation -->
+        <section class="section dark-section" id="foundation">
+            <div class="container">
+                <h2 class="section-title" data-animate>How AI Works</h2>
+                <p class="section-subtitle" data-animate>AI predicts the next token based on vector weights</p>
+                <div class="foundation-flow" data-animate>
+                    <div class="flow-item glass">
+                        <div class="flow-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="var(--electric-blue)" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                            </svg></div>
+                        <h4>Prompt</h4>
+                        <p>Your specifications</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item glass">
+                        <div class="flow-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="var(--violet)" stroke-width="2">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                            </svg></div>
+                        <h4>Training Data</h4>
+                        <p>Algorithmic base</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item glass">
+                        <div class="flow-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="var(--electric-blue)" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
+                                <rect x="9" y="9" width="6" height="6" />
+                            </svg></div>
+                        <h4>Context Window</h4>
+                        <p>Working memory</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item glass">
+                        <div class="flow-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="var(--violet)" stroke-width="2">
+                                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                            </svg></div>
+                        <h4>RAG Integration</h4>
+                        <p>Corporate records</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-item glass">
+                        <div class="flow-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="var(--electric-blue)" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg></div>
+                        <h4>Live Telemetry</h4>
+                        <p>API Integration</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: The Zero-Context Problem -->
+        <section class="section" id="context">
+            <div class="container">
+                <h2 class="section-title" data-animate>Lesson 01: <span class="gradient-text">The Zero-Context
+                        Problem</span></h2>
+                <div class="alien-concepts">
+                    <div class="concept-box glass" data-animate>
+                        <div class="concept-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 16v-4" />
+                                <path d="M12 8h.01" />
+                            </svg>
+                        </div>
+                        <h3>Algorithmic Translation</h3>
+                        <p>AI has vast global training data but holds zero context about <strong>your specific business
+                                environment</strong>.</p>
+                    </div>
+                    <div class="concept-box glass" data-animate>
+                        <div class="concept-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                            </svg>
+                        </div>
+                        <h3>The Literal Processor</h3>
+                        <p>Vague requests lead to output that is technically correct but <strong>contextually
+                                useless</strong> for your team.</p>
+                    </div>
+                    <div class="concept-box glass" data-animate>
+                        <div class="concept-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                        </div>
+                        <h3>The Clarity Principle</h3>
+                        <p><strong>Output precision = Input clarity</strong></p>
+                        <p class="formula">Better structured constraints → Superior engineering results</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: 6-Part Framework -->
+        <section class="section" id="framework">
+            <div class="container">
+                <h2 class="section-title" data-animate>Lesson 02: <span class="gradient-text">The 6-Part
+                        Framework</span></h2>
+                <div class="framework-grid">
+                    <div class="framework-card glass interactive" data-animate data-part="1">
+                        <div class="card-number">1</div>
+                        <h3>ROLE</h3>
+                        <p class="card-desc">Define the persona</p>
+                        <div class="card-detail">
+                            <p>Establish who the AI should be. Expert consultant? Technical writer? Creative strategist?
+                            </p>
+                        </div>
+                    </div>
+                    <div class="framework-card glass interactive" data-animate data-part="2">
+                        <div class="card-number">2</div>
+                        <h3>CONTEXT</h3>
+                        <p class="card-desc">Provide background</p>
+                        <div class="card-detail">
+                            <p>Share relevant situational information, constraints, and business context.</p>
+                        </div>
+                    </div>
+                    <div class="framework-card glass interactive" data-animate data-part="3">
+                        <div class="card-number">3</div>
+                        <h3>TASK</h3>
+                        <p class="card-desc">Specify the action</p>
+                        <div class="card-detail">
+                            <p>Clearly define what you want the AI to do. Be specific and actionable.</p>
+                        </div>
+                    </div>
+                    <div class="framework-card glass interactive" data-animate data-part="4">
+                        <div class="card-number">4</div>
+                        <h3>FORMAT</h3>
+                        <p class="card-desc">Define structure & tone</p>
+                        <div class="card-detail">
+                            <p>Specify output format: bullet points, essay, code, table. Set the tone.</p>
+                        </div>
+                    </div>
+                    <div class="framework-card glass interactive" data-animate data-part="5">
+                        <div class="card-number">5</div>
+                        <h3>EXAMPLES</h3>
+                        <p class="card-desc">Show, don't just tell</p>
+                        <div class="card-detail">
+                            <p>Provide concrete examples of desired output. Few-shot learning works.</p>
+                        </div>
+                    </div>
+                    <div class="framework-card glass interactive" data-animate data-part="6">
+                        <div class="card-number">6</div>
+                        <h3>CONSTRAINTS</h3>
+                        <p class="card-desc">What to avoid</p>
+                        <div class="card-detail">
+                            <p>Define boundaries, limitations, and what NOT to include in the output.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Examples Comparison -->
+        <section class="section dark-section" id="examples">
+            <div class="container">
+                <h2 class="section-title" data-animate>Vague vs. Specific Examples</h2>
+                <div class="comparison-container">
+                    <div class="comparison-item" data-animate>
+                        <h3>Email Campaign</h3>
+                        <div class="comparison-grid glass">
+                            <div class="comparison-side vague">
+                                <div class="tag bad">❌ Vague</div>
+                                <p>"Write an email about our product"</p>
+                            </div>
+                            <div class="comparison-divider"></div>
+                            <div class="comparison-side specific">
+                                <div class="tag good">✅ Specific</div>
+                                <p>"Act as a B2B SaaS email marketer. Write a 150-word welcome email for new trial users
+                                    of our project management tool, highlighting 3 key features, using a friendly
+                                    professional tone, and including a CTA to schedule a demo."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-item" data-animate>
+                        <h3>Advertisement Copy</h3>
+                        <div class="comparison-grid glass">
+                            <div class="comparison-side vague">
+                                <div class="tag bad">❌ Vague</div>
+                                <p>"Make an ad"</p>
+                            </div>
+                            <div class="comparison-divider"></div>
+                            <div class="comparison-side specific">
+                                <div class="tag good">✅ Specific</div>
+                                <p>"Create a Facebook ad (headline + 2 lines) for Gen-Z audience promoting sustainable
+                                    sneakers. Emphasize eco-friendly materials and urban style. Tone: casual, authentic.
+                                    Avoid corporate language."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-item" data-animate>
+                        <h3>Marketing Strategy</h3>
+                        <div class="comparison-grid glass">
+                            <div class="comparison-side vague">
+                                <div class="tag bad">❌ Vague</div>
+                                <p>"Give me marketing ideas"</p>
+                            </div>
+                            <div class="comparison-divider"></div>
+                            <div class="comparison-side specific">
+                                <div class="tag good">✅ Specific</div>
+                                <p>"Act as a growth marketing strategist for a B2C mobile fitness app. Propose 5 user
+                                    acquisition strategies for Q1 2024 with $50K budget. Format as a table with:
+                                    Strategy, Channel, Cost, Expected CAC, Timeline."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-item" data-animate>
+                        <h3>Meeting Summary</h3>
+                        <div class="comparison-grid glass">
+                            <div class="comparison-side vague">
+                                <div class="tag bad">❌ Vague</div>
+                                <p>"Summarize the meeting notes."</p>
+                            </div>
+                            <div class="comparison-divider"></div>
+                            <div class="comparison-side specific">
+                                <div class="tag good">✅ Specific</div>
+                                <p>"Act as an Executive Assistant. Summarize these raw transcript notes into 3 sections:
+                                    1. Decisions Made, 2. Open Questions, 3. Action Items with assigned owners and
+                                    deadlines. Tone: Concise and professional."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-item" data-animate>
+                        <h3>Workflow Optimization</h3>
+                        <div class="comparison-grid glass">
+                            <div class="comparison-side vague">
+                                <div class="tag bad">❌ Vague</div>
+                                <p>"How can I improve my team's workflow?"</p>
+                            </div>
+                            <div class="comparison-divider"></div>
+                            <div class="comparison-side specific">
+                                <div class="tag good">✅ Specific</div>
+                                <p>"Context: I manage a team of 5 designers. Problem: Our project review cycle takes 3
+                                    days. Task: Propose 3 specific process changes or tool automations to reduce review
+                                    time to &lt;24 hours."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-item" data-animate>
+                        <h3>Customer Support</h3>
+                        <div class="comparison-grid glass">
+                            <div class="comparison-side vague">
+                                <div class="tag bad">❌ Vague</div>
+                                <p>"Reply to this customer's complaint."</p>
+                            </div>
+                            <div class="comparison-divider"></div>
+                            <div class="comparison-side specific">
+                                <div class="tag good">✅ Specific</div>
+                                <p>"Act as a Senior Support Manager. Draft a response to a client whose delivery was
+                                    delayed. Acknowledge the delay, offer a 20% discount on their next order, and
+                                    maintain an empathetic yet professional tone."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Iteration Loop -->
+        <section class="section" id="iteration">
+            <div class="container">
+                <h2 class="section-title" data-animate>Lesson 03: <span class="gradient-text">The Iteration Loop</span>
+                </h2>
+                <p class="section-subtitle" data-animate>Usually takes 3-5 rounds to perfect</p>
+                <div class="iteration-diagram" data-animate>
+                    <div class="iteration-step glass step-1">
+                        <div class="step-number">1</div>
+                        <h3>Prompt</h3>
+                        <p>Create your initial prompt</p>
+                    </div>
+                    <div class="iteration-arrow">→</div>
+                    <div class="iteration-step glass step-2">
+                        <div class="step-number">2</div>
+                        <h3>Review</h3>
+                        <p>Analyze the output quality</p>
+                    </div>
+                    <div class="iteration-arrow">→</div>
+                    <div class="iteration-step glass step-3">
+                        <div class="step-number">3</div>
+                        <h3>Refine</h3>
+                        <p>Adjust and improve prompt</p>
+                    </div>
+                    <div class="iteration-arrow">→</div>
+                    <div class="iteration-step glass step-4">
+                        <div class="step-number">4</div>
+                        <h3>Repeat</h3>
+                        <p>Continue until satisfied</p>
+                    </div>
+                </div>
+                <div class="iteration-note glass" data-animate>
+                    <p>💡 <strong>Pro Tip:</strong> Don't expect perfection on the first try. Embrace the iterative
+                        process.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Advanced Techniques -->
+        <section class="section dark-section" id="advanced">
+            <div class="container">
+                <h2 class="section-title" data-animate>Lesson 04: <span class="gradient-text">Advanced Techniques</span>
+                </h2>
+                <div class="advanced-grid">
+                    <div class="advanced-card glass" data-animate>
+                        <div class="advanced-icon">🎯</div>
+                        <h3>Meta Prompting</h3>
+                        <p class="desc">Let AI write the prompt for you</p>
+                        <div class="code-example">
+                            <code>"Help me write a prompt that will generate detailed user personas for a SaaS product"</code>
+                        </div>
+                    </div>
+                    <div class="advanced-card glass" data-animate>
+                        <div class="advanced-icon">🔗</div>
+                        <h3>Chain Prompting</h3>
+                        <p class="desc">Break complex tasks into sequential steps</p>
+                        <div class="code-example">
+                            <code>Step 1: Research → Step 2: Outline → Step 3: Draft → Step 4: Edit</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 14: Prompt Stack -->
+        <section class="section" id="stack">
+            <div class="container">
+                <h2 class="section-title" data-animate>Advanced R&D: <span class="gradient-text">The Prompt Stack</span>
+                </h2>
+                <p class="section-subtitle" data-animate>System Prompt Layers</p>
+                <div class="stack-layers" data-animate>
+                    <div class="stack-layer glass layer-1">
+                        <div class="layer-number">1</div>
+                        <h3>Identity</h3>
+                        <p>Define the AI's role and personality</p>
+                    </div>
+                    <div class="stack-layer glass layer-2">
+                        <div class="layer-number">2</div>
+                        <h3>Knowledge</h3>
+                        <p>Inject domain-specific information</p>
+                    </div>
+                    <div class="stack-layer glass layer-3">
+                        <div class="layer-number">3</div>
+                        <h3>Guardrails</h3>
+                        <p>Set safety constraints and boundaries</p>
+                    </div>
+                    <div class="stack-layer glass layer-4">
+                        <div class="layer-number">4</div>
+                        <h3>Output Schema</h3>
+                        <p>Define structured response format</p>
+                    </div>
+                </div>
+                <div class="research-note glass" data-animate>
+                    <h4>Iterative Prompt Research</h4>
+                    <p>✓ Version control your prompts<br>✓ A/B test different variations<br>✓ Track performance metrics
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 15: Templates -->
+        <section class="section dark-section" id="templates">
+            <div class="container">
+                <h2 class="section-title" data-animate>Power User <span class="gradient-text">Prompt Templates</span>
+                </h2>
+                <p class="section-subtitle" data-animate>Incorporating the complete 21-point Master Framework for
+                    Professionals</p>
+                <div class="templates-grid">
+                    <!-- Template 1: Strategic Project Lead (Integration, Logic Gate, Multi-Layer, Basic Structure) -->
+                    <div class="template-card glass" data-animate>
+                        <div class="template-header">
+                            <h3>🚀 Strategic Project Lead</h3>
+                            <button class="copy-btn" onclick="copyTemplate('project')">Copy</button>
+                        </div>
+                        <div class="template-content" id="project-template">
+                            <p><strong>Role:</strong> Act as a Senior Project Lead for [Project/Goal].</p>
+                            <p><strong>Logical Gate:</strong> Walk me through this in 3 phases: 1. Strategy, 2.
+                                Execution, 3. Review. Ask for current constraints before starting Phase 1.</p>
+                            <p><strong>Nested Complexity:</strong> Structure responses in 3 levels: Level 1: Global
+                                Objectives, Level 2: Component Breakdown, Level 3: Individual Action Items.</p>
+                            <p><strong>Integration:</strong> Track our progress in a 'Project Status' checklist at the
+                                end of every message. Maintain "state" across our collaboration.</p>
+                        </div>
+                    </div>
+
+                    <!-- Template 2: The Critical Analyst (Red Team, Investigator, Vision) -->
+                    <div class="template-card glass" data-animate>
+                        <div class="template-header">
+                            <h3>🛡️ The Critical Risk Analyst</h3>
+                            <button class="copy-btn" onclick="copyTemplate('analyst')">Copy</button>
+                        </div>
+                        <div class="template-content" id="analyst-template">
+                            <p><strong>Role:</strong> Act as a Critical Risk Analyst specialized in identifying blind
+                                spots.</p>
+                            <p><strong>Red Team:</strong> Analyze this proposal from three perspectives: 1. A Skeptic
+                                (Risks), 2. An Optimist (Opportunities), 3. A Practical Auditor (Feasibility).</p>
+                            <p><strong>Investigator:</strong> I'll provide the data summary. Before providing a
+                                solution, your task is to find the root cause. Ask me for 3 specific details you believe
+                                are missing.</p>
+                            <p><strong>Vision Analysis:</strong> [Upload Image] Analyze this layout/document. Spot
+                                alignment shifts, visual hierarchy issues, or readability friction points.</p>
+                        </div>
+                    </div>
+
+                    <!-- Template 3: Executive Editor & Mirror (Identity, Debugger, Guardrails) -->
+                    <div class="template-card glass" data-animate>
+                        <div class="template-header">
+                            <h3>🔧 Executive Editor & Mirror</h3>
+                            <button class="copy-btn" onclick="copyTemplate('editor')">Copy</button>
+                        </div>
+                        <div class="template-content" id="editor-template">
+                            <p><strong>Identity:</strong> Analyze the tone, style, and formatting patterns in this text:
+                                [Paste Sample]. Now, rewrite the [New Content] using those exact same conventions.</p>
+                            <p><strong>The Debugger:</strong> The previous version had a [Issue/Error]. Analyze why the
+                                reasoning failed before providing a refactored, refined version.</p>
+                            <p><strong>Guardrails:</strong> Context: Target audience is [Audience]. Constraint: Do not
+                                use [Jargon/Tone]. Use only [Allowed Style] and follow the 'Less is More' principle.</p>
+                        </div>
+                    </div>
+
+                    <!-- Template 4: Multi-Domain Insights Engine (Signal, Innovator, CoT) -->
+                    <div class="template-card glass" data-animate>
+                        <div class="template-header">
+                            <h3>📊 Multi-Domain Insights Engine</h3>
+                            <button class="copy-btn" onclick="copyTemplate('insights')">Copy</button>
+                        </div>
+                        <div class="template-content" id="insights-template">
+                            <p><strong>The Signal:</strong> [Upload Data/Document] Identify the core trends hidden in
+                                this information. Find the 'Needle in the haystack' that others usually ignore.</p>
+                            <p><strong>The Innovator:</strong> Apply logic from the field of [Different Industry] to our
+                                current [Problem]. How can we use [External Concept] to solve this bottleneck?</p>
+                            <p><strong>CoT:</strong> Show me your complete thought process step-by-step. Analyze: 1.
+                                Impact, 2. Scalability, 3. Cost. Provide the recommendation only after this analysis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Template 5: Adaptive Mentor & Clarifier (Mentor, Clarifier, Scaler) -->
+                    <div class="template-card glass" data-animate>
+                        <div class="template-header">
+                            <h3>🎓 Adaptive Mentor & Clarifier</h3>
+                            <button class="copy-btn" onclick="copyTemplate('mentor')">Copy</button>
+                        </div>
+                        <div class="template-content" id="mentor-template">
+                            <p><strong>The Clarifier:</strong> I want to 'Achieve [Goal]'. Before proposing a plan, list
+                                10 clarifying questions I should answer to ensure we build exactly what is needed.</p>
+                            <p><strong>The Mentor:</strong> I want to learn [Skill/Topic]. Don't give me the full lesson
+                                yet. First, give me a 3-question assessment to see what I already know. Create a custom
+                                learning path.</p>
+                            <p><strong>The Scaler:</strong> Create a standardized 'Prompt Template' for my team to
+                                ensure every [Type of Output] maintains high quality and follows our core principles.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Template 6: Creative Bridge & Voice (Digitizer, Rubber Duck, Visualizer) -->
+                    <div class="template-card glass" data-animate>
+                        <div class="template-header">
+                            <h3>🎨 Creative Bridge & Voice</h3>
+                            <button class="copy-btn" onclick="copyTemplate('bridge')">Copy</button>
+                        </div>
+                        <div class="template-content" id="bridge-template">
+                            <p><strong>The Digitizer:</strong> [Upload Image/Sketch] Extract the core logic/steps from
+                                this visual. Task: Convert these hand-drawn ideas into a structured Markdown outline or
+                                diagram code.</p>
+                            <p><strong>Visualizer:</strong> Describe a minimalist, professional visual representation
+                                for our [Idea]. Focus on monochromatic tones and clear spacing for a premium feel.</p>
+                            <p><strong>Rubber Duck:</strong> (Voice Mode) I'm thinking through a complex decision
+                                regarding [Topic]. I'll explain my reasoning; interrupt me immediately if you detect a
+                                flaw in my logic.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 16: Anti-Patterns -->
+        <section class="section" id="antipatterns">
+            <div class="container">
+                <h2 class="section-title" data-animate>Common Mistakes: <span class="gradient-text">Anti-Patterns</span>
+                </h2>
+                <div class="antipatterns-grid">
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>Ambiguous Role</h4>
+                            <p>"Write something about marketing"</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Clear Role Definition</h4>
+                            <p>"Act as a B2B SaaS marketing director with 10 years experience..."</p>
+                        </div>
+                    </div>
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>No Format Specified</h4>
+                            <p>"Tell me about quarterly results"</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Format as Table</h4>
+                            <p>"Provide Q4 results in a table: Revenue, Growth %, Top 3 Products, Key Metrics"</p>
+                        </div>
+                    </div>
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>Stacking Too Many Tasks</h4>
+                            <p>"Research, analyze, write, and design..."</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Chain Prompting</h4>
+                            <p>Break into sequential prompts: First research, then analyze, then write...</p>
+                        </div>
+                    </div>
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>Ignoring Iteration</h4>
+                            <p>Expecting perfection on the very first try</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Embrace the Loop</h4>
+                            <p>Plan for 3-5 iterations to refine and polish the output</p>
+                        </div>
+                    </div>
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>Conflicting Goals</h4>
+                            <p>"Make the report extremely detailed but also very short."</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Prioritize Constraint</h4>
+                            <p>"Write a 1-page summary, then provide a detailed data appendix."</p>
+                        </div>
+                    </div>
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>The "It" Problem</h4>
+                            <p>"Read the email and fix it so it looks better."</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Explicit Targets</h4>
+                            <p>"Rewrite the 'Call to Action' section of the email to be more persuasive."</p>
+                        </div>
+                    </div>
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>Weak Verb Prompts</h4>
+                            <p>"Please try to make this sound a bit more professional."</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Authoritative Verbs</h4>
+                            <p>"Rewrite this in an authoritative tone, removing all passive voice."</p>
+                        </div>
+                    </div>
+                    <div class="antipattern-item glass" data-animate>
+                        <div class="mistake">
+                            <span class="badge bad">❌ Mistake</span>
+                            <h4>The Data Mystery</h4>
+                            <p>"Fix my Excel formula that isn't working."</p>
+                        </div>
+                        <div class="fix">
+                            <span class="badge good">✅ Fix</span>
+                            <h4>Contextual Debugging</h4>
+                            <p>"My VLOOKUP fails with #N/A. Here is my table structure and current formula..."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="protips-box glass" data-animate>
+                    <h4>🎯 Pro Tips</h4>
+                    <div class="tips-grid">
+                        <div class="tip">
+                            <strong>Socratic Trick:</strong> Ask AI to ask YOU clarifying questions first
+                        </div>
+                        <div class="tip">
+                            <strong>Confidence Calibration:</strong> Request AI to indicate certainty levels
+                        </div>
+                        <div class="tip">
+                            <strong>'Show Your Work':</strong> Ask for reasoning process, not just answers
+                        </div>
+                        <div class="tip">
+                            <strong>Tone Anchoring:</strong> Provide example sentences for desired voice
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 17: Future Trends -->
+        <section class="section dark-section" id="future">
+            <div class="container">
+                <h2 class="section-title" data-animate>Future <span class="gradient-text">Trends</span></h2>
+                <div class="future-grid">
+                    <div class="future-card glass" data-animate>
+                        <div class="future-icon">🔧</div>
+                        <h3>Prompt Compilers</h3>
+                        <p class="tech-name">DSPy</p>
+                        <p>Automated prompt optimization through programmatic frameworks</p>
+                    </div>
+                    <div class="future-card glass" data-animate>
+                        <div class="future-icon">🎨</div>
+                        <h3>Multimodal Prompts</h3>
+                        <p class="tech-name">Vision + Text + Audio</p>
+                        <p>Seamless integration of images, video, audio, and text in single prompts</p>
+                    </div>
+                    <div class="future-card glass" data-animate>
+                        <div class="future-icon">🤖</div>
+                        <h3>Agentic Loops</h3>
+                        <p class="tech-name">Autonomous AI Agents</p>
+                        <p>Self-improving systems that iterate and optimize without human intervention</p>
+                    </div>
+                    <div class="future-card glass" data-animate>
+                        <div class="future-icon">🏪</div>
+                        <h3>Prompt Marketplaces</h3>
+                        <p class="tech-name">Buying & Selling Prompts</p>
+                        <p>Emergence of economies around high-quality, specialized prompts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 18: Key Takeaways -->
+        <section class="section" id="takeaways">
+            <div class="container">
+                <h2 class="section-title" data-animate>Key <span class="gradient-text">Takeaways</span></h2>
+                <div class="takeaways-list">
+                    <div class="takeaway-item glass" data-animate>
+                        <div class="takeaway-number">1</div>
+                        <p>AI predicts the next word based on patterns — your prompt shapes everything</p>
+                    </div>
+                    <div class="takeaway-item glass" data-animate>
+                        <div class="takeaway-number">2</div>
+                        <p>Write for an alien: Provide complete context, AI knows everything but nothing about you</p>
+                    </div>
+                    <div class="takeaway-item glass" data-animate>
+                        <div class="takeaway-number">3</div>
+                        <p>Master the 6-part framework: Role, Context, Task, Format, Examples, Constraints</p>
+                    </div>
+                    <div class="takeaway-item glass" data-animate>
+                        <div class="takeaway-number">4</div>
+                        <p>Embrace iteration: 3-5 rounds is normal, perfection takes refinement</p>
+                    </div>
+                    <div class="takeaway-item glass" data-animate>
+                        <div class="takeaway-number">5</div>
+                        <p>AI amplifies expertise: It enhances your domain knowledge, not replaces it</p>
+                    </div>
+                    <div class="takeaway-item glass" data-animate>
+                        <div class="takeaway-number">6</div>
+                        <p>Advanced techniques unlock power: Meta-prompting and chain-prompting solve complex problems
+                        </p>
+                    </div>
+                    <div class="takeaway-item glass" data-animate>
+                        <div class="takeaway-number">7</div>
+                        <p>Zero-Trust Validation: Always verify AI-generated facts, calculations, and code to prevent
+                            hallucination risks</p>
+                    </div>
+                </div>
+                <div class="final-cta" data-animate>
+                    <h3>Start Building Better Prompts Today</h3>
+                    <p>Apply these frameworks to transform your AI interactions</p>
+                    <div class="cta-buttons">
+                        <button class="btn-primary" onclick="scrollToSection(0)">Start from Beginning</button>
+                        <button class="btn-secondary" onclick="window.open('#templates', '_self')">View
+                            Templates</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 Advanced Prompt Engineering</p>
+            <div class="footer-links">
+                <a href="#hero">Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
